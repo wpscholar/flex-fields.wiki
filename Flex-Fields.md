@@ -25,3 +25,8 @@ Available storage types:
 * Site Options
 * Term Meta
 * User Meta
+
+***
+
+**Project Lead:** Micah Wood ([wpscholar](https://github.com/wpscholar))
+**Contributors:** David Wood ([dfwood90](https://github.com/dfwood90))
