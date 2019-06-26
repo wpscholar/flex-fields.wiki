@@ -28,5 +28,5 @@ Available storage types:
 
 ***
 
-**Project Lead:** Micah Wood ([wpscholar](https://github.com/wpscholar))
+**Project Lead:** Micah Wood ([wpscholar](https://github.com/wpscholar))<br />
 **Contributors:** David Wood ([dfwood90](https://github.com/dfwood90))
